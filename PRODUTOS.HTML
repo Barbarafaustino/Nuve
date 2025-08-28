@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUVE Skincare</title>
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="IMG/logotipo-da-nuve.gif" alt="NUVE Skincare" width="150" height="auto" />
+        </div>
+        <nav class="menu">
+            <a href="index.html">Menu</a>
+            <a href="SOBRE.HTML">Colaboradores</a>
+            <a href="PRODUTOS.HTML">Produtos</a>
+            <button id="openCart" class="btn-cart">Minha Sacola</button>
+        </nav>
+    </header>
+
+
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
+        <h1>Pele Seca</h1>
+
+
+
+        <div class="grid" id="products">
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="1" data-name="Creme de olheira" data-price="79.90">
+                <div class="img"></div>
+                <img src="IMG/creme de olheira.png" alt="Creme de olheira" class="w-100">
+                <h3>Sérum Ácido Hialurônico 30ml</h3>
+                <span class="price">R$ 79,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Creme em gel" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/creme em gel.png" alt="Creme em gel" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Hidratante facial" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/hidratante.png" alt="Hidratante facial" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+        </div>
+
+
+
+        <h1>Pele Mista </h1>
+        <div class="grid" id="products">
+
+            <div class="card" data-id="2" data-name="Máscara de argila" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/mascara de argila.png" alt="Máscara de argila" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Sabonete líquido" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/sabonete líquido.png" alt="Sabonete líquido" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Sérum" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/serum.png" alt="Sérum" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+
+        </div>
+        <!-- Produtos de exemplo -->
+
+
+        <h1>Pele Oleosa</h1>
+        <div class="grid" id="products">
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Sérum pele seca" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/serum pele seca.png" alt="Sérum pele seca" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Creme em gel" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/creme em gel.png" alt="Creme em gel" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+            <!-- Produtos de exemplo -->
+            <div class="card" data-id="2" data-name="Creme em gel" data-price="59.90">
+                <div class="img">
+                    <img src="IMG/creme em gel.png" alt="Creme em gel" class="w-100">
+                </div>
+                <h3>Gel de Limpeza 200ml</h3>
+                <span class="price">R$ 59,90</span>
+                <button class="btn add">Adicionar à sacola</button>
+            </div>
+
+        </div>
+
+
+        </div>
+
+        <!-- Produtos de exemplo -->
+
+    </main>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- CARRINHO -->
+    <aside class="cart" id="cart">
+        <header>
+            <button id="closeCart" class="close-btn">← Recolher</button>
+            <h2>Minha Sacola</h2>
+        </header>
+
+        <!-- Estado vazio -->
+        <div class="empty" id="emptyState">
+            <h3>Sua sacola está vazia =(</h3>
+            <p>Volte e explore para adicionar produtos.</p>
+        </div>
+
+        <!-- Itens -->
+        <div class="items" id="items"></div>
+
+        <!-- Resumo -->
+        <div class="summary" id="summary" style="display:none">
+            <p><strong>Subtotal:</strong> <span id="subtotal">R$ 0,00</span></p>
+            <p><strong>Total:</strong> <span id="total">R$ 0,00</span></p>
+            <a href="CADASTRO.HTML"><button class="btn checkout">Finalizar Compra</button></a>
+
+        </div>
+        <script>
+            // Redireciona para a página de login
+            document.getElementById("finalizar").addEventListener("click", function () {
+                window.location.href = "CADASTRO.HTML"; // Vai para a pasta/página de login
+            });
+        </script>
+    </aside>
+
+    <script src="script.js"></script>
+    <script>
+
+        const openCartBtn = document.getElementById("openCart");
+        const closeCartBtn = document.getElementById("closeCart");
+        const overlay = document.getElementById("overlay");
+        const cart = document.getElementById("cart");
+        const itemsContainer = document.getElementById("items");
+        const emptyState = document.getElementById("emptyState");
+        const summary = document.getElementById("summary");
+        const subtotalEl = document.getElementById("subtotal");
+        const totalEl = document.getElementById("total");
+
+        let cartItems = [];
+
+        function toggleCart(open) {
+            if (open) {
+                cart.classList.add("active");
+                overlay.style.display = "block";
+            } else {
+                cart.classList.remove("active");
+                overlay.style.display = "none";
+            }
+        }
+
+        openCartBtn.addEventListener("click", () => toggleCart(true));
+        closeCartBtn.addEventListener("click", () => toggleCart(false));
+        overlay.addEventListener("click", () => toggleCart(false));
+
+        document.querySelectorAll(".add").forEach(btn => {
+            btn.addEventListener("click", e => {
+                const card = e.target.closest(".card");
+                const id = card.dataset.id;
+                const name = card.dataset.name;
+                const price = parseFloat(card.dataset.price);
+
+                const existing = cartItems.find(item => item.id === id);
+                if (existing) {
+                    existing.qty++;
+                } else {
+                    cartItems.push({ id, name, price, qty: 1 });
+                }
+                renderCart();
+                toggleCart(true);
+            });
+        });
+
+        function renderCart() {
+            itemsContainer.innerHTML = "";
+            if (cartItems.length === 0) {
+                emptyState.style.display = "block";
+                summary.style.display = "none";
+                return;
+            }
+            emptyState.style.display = "none";
+            summary.style.display = "block";
+
+            let subtotal = 0;
+            cartItems.forEach(item => {
+                subtotal += item.price * item.qty;
+                const div = document.createElement("div");
+                div.classList.add("cart-item");
+                div.innerHTML = `
+      <p><strong>${item.name}</strong></p>
+      <p>Qtd: ${item.qty} | R$ ${(item.price * item.qty).toFixed(2)}</p>
+      <button class="remove">Remover</button>
+    `;
+                div.querySelector(".remove").addEventListener("click", () => {
+                    cartItems = cartItems.filter(i => i.id !== item.id);
+                    renderCart();
+                });
+                itemsContainer.appendChild(div);
+            });
+
+            subtotalEl.textContent = `R$ ${subtotal.toFixed(2)}`;
+            totalEl.textContent = `R$ ${subtotal.toFixed(2)}`;
+        }
+    </script>
+
+    <footer class="footer" aria-label="Rodapé do site de skincare">
+        <div class="container">
+            <div class="grid">
+                <!-- Sobre a marca -->
+                <section class="section">
+                    <div class="brand" aria-label="Identidade da marca">
+                        <span class="brand__logo" aria-hidden="true"></span>
+                        <span class="brand__name">NUVE</span>
+                    </div>
+                    <p class="brand__tag">Cuidados que iluminam a sua pele: fórmulas limpas, resultados reais e um
+                        ritual que abraça você todos os dias.</p>
+                    <span class="badge" title="Dermatologicamente testado">
+                        <span class="dot" aria-hidden="true"></span>
+                        Dermatologicamente testado
+                    </span>
+                </section>
+
+                <!-- Navegação -->
+                <nav class="section" aria-label="Navegação do rodapé">
+                    <h4>PRODUTOS</h4>
+                    <ul class="links">
+                        <li><a href="#">Pele seca</a></li>
+                        <li><a href="#">Pele mista </a></li>
+                        <li><a href="#">Pele oleosa</a></li>
+
+                    </ul>
+                </nav>
+
+
+
+                <!-- Newsletter -->
+                <section class="section" aria-label="Assine nossa newsletter">
+                    <h4>Fique por dentro</h4>
+                    <div class="newsletter">
+                        <p>Siga as nas nossa redes sociais </p>
+
+                        <div class="social">
+                            <a href="https://instagram.com" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+                            </a>
+                            <a href="https://wa.me/seunumerowhatsapp" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111728.png" alt="WhatsApp">
+                            </a>
+                            <a href="https://t.me/seutelegram" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram">
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="divider" role="separator" aria-hidden="true"></div>
+
+            <div class="bottom">
+
+                <div class="payments" aria-label="Formas de pagamento aceitas">
+                    <span class="chip" title="Cartões de crédito">
+                        <!-- Cartão -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="2" y="5" width="20" height="14" rx="2" ry="2" stroke-width="1.5" />
+                            <line x1="2" y1="10" x2="22" y2="10" stroke-width="1.5" />
+                        </svg>
+                        Cartões
+                    </span>
+                    <span class="chip" title="Pix">
+                        <!-- Pix -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M7 7l5-5 5 5-5 5-5-5zm0 10l5 5 5-5-5-5-5 5z" stroke-width="1.5" />
+                        </svg>
+                        Pix
+                    </span>
+                    <span class="chip" title="Boleto bancário">
+                        <!-- Boleto -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="3" y="4" width="18" height="16" rx="2" stroke-width="1.5" />
+                            <path d="M7 6v12M11 6v12M15 6v12M19 6v12" stroke-width="1.2" />
+                        </svg>
+                        Boleto
+                    </span>
+                </div>
+
+                </span>
+            </div>
+        </div>
+        </div>
+    </footer>
